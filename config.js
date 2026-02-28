@@ -6,7 +6,7 @@
 const CONFIG = {
     // Development: ใช้ localhost
     // Production: เปลี่ยนเป็น URL ของ Render เช่น 'https://your-app-name.onrender.com'
-    API_URL: 'https://lottery-limit-backend.onrender.com',
+    API_URL: 'https://testlotterrybackend.onrender.com',
     
     // Token key for localStorage
     TOKEN_KEY: 'lottery_token',

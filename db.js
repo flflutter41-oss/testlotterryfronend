@@ -2,7 +2,7 @@
 // ใช้ CONFIG.API_URL จาก config.js
 const API_BASE = (typeof CONFIG !== 'undefined' && CONFIG.API_URL) 
     ? CONFIG.API_URL 
-    : 'https://lottery-limit-backend.onrender.com';
+    : 'https://testlotterrybackend.onrender.com';
 
 // ==================== RETRY & CACHE UTILITIES ====================
 const apiCache = new Map();
